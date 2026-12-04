@@ -125,6 +125,8 @@ nav:
           - Benzene Condenser: examples/equipment/heatexchanger/benzene_condenser.md
           - Double Pipe: examples/equipment/heatexchanger/double_pipe.md
           - N Proponal Condenser : examples/equipment/heatexchanger/nproponal_condenser.md
+      - Flowsheets:
+          - Benzene-Toluene Column with Condenser and Reboiler: examples/integration/btx_column_flowsheet.md
           
           
 

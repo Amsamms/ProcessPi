@@ -58,3 +58,11 @@ This gallery demonstrates pipeline sizing, pressure drop, and network modeling u
     Estimate pressure drop using Hazen–Williams formula in US units.
 
 </div>
+
+## Flowsheets
+<div class="grid cards" markdown>
+
+-   **[Benzene-Toluene Column with Condenser and Reboiler](integration/btx_column_flowsheet.md)**  
+    A distillation column with a water-cooled condenser, a reflux splitter and a steam reboiler, its recycle loop solved with tear streams.
+
+</div>
